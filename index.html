@@ -1,1 +1,173 @@
-CORINTHIANS FC.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corinthians - O Timão</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .titulo-section {
+            color: #e60000;
+            font-size: 1.8em;
+        }
+        .tabela-titulos, .tabela-jogadores {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .tabela-titulos th, .tabela-jogadores th, .tabela-titulos td, .tabela-jogadores td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .tabela-titulos th, .tabela-jogadores th {
+            background-color: #333;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Corinthians - O Timão</h1>
+        <p>História, jogadores e títulos do Sport Club Corinthians Paulista</p>
+    </header>
+
+    <nav>
+        <a href="#historia">História</a>
+        <a href="#jogadores">Jogadores</a>
+        <a href="#titulos">Títulos</a>
+        <a href="#fale-conosco">Fale Conosco</a>
+    </nav>
+
+    <section id="historia">
+        <h2 class="titulo-section">História do Corinthians</h2>
+        <p>O Sport Club Corinthians Paulista, conhecido popularmente como Corinthians, é um dos maiores clubes de futebol do Brasil. Fundado em 1º de setembro de 1910, o clube tem uma rica história de vitórias e uma enorme torcida, a Fiel Torcida. O Corinthians já conquistou inúmeros títulos nacionais e internacionais, incluindo a Copa do Mundo de Clubes da FIFA em 2000 e 2012.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Corinthians_crest.svg/1200px-Corinthians_crest.svg.png" alt="Escudo do Corinthians" style="max-width: 100%; height: auto;">
+    </section>
+
+    <section id="jogadores">
+        <h2 class="titulo-section">Jogadores Famosos</h2>
+        <p>Ao longo de sua história, o Corinthians contou com grandes jogadores que marcaram época e ajudaram a conquistar diversos títulos. Alguns dos mais conhecidos incluem:</p>
+
+        <table class="tabela-jogadores">
+            <tr>
+                <th>Jogador</th>
+                <th>Posição</th>
+                <th>Período no Corinthians</th>
+            </tr>
+            <tr>
+                <td>Ronaldo Fenômeno</td>
+                <td>Atacante</td>
+                <td>2009 - 2011</td>
+            </tr>
+            <tr>
+                <td>Sociedade: Sócrates</td>
+                <td>Meio-Campo</td>
+                <td>1978 - 1984</td>
+            </tr>
+            <tr>
+                <td>Rivaldo</td>
+                <td>Meio-Campo</td>
+                <td>1994 - 1996</td>
+            </tr>
+            <tr>
+                <td>Cássio</td>
+                <td>Goleiro</td>
+                <td>2012 - Presente</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="titulos">
+        <h2 class="titulo-section">Títulos Importantes</h2>
+        <p>O Corinthians é um dos clubes mais vitoriosos do Brasil, com conquistas tanto no Brasil quanto no exterior. Entre os títulos mais importantes estão:</p>
+
+        <table class="tabela-titulos">
+            <tr>
+                <th>Título</th>
+                <th>Ano</th>
+                <th>Competição</th>
+            </tr>
+            <tr>
+                <td>Copa do Mundo de Clubes da FIFA</td>
+                <td>2000, 2012</td>
+                <td>Internacional</td>
+            </tr>
+            <tr>
+                <td>Copa Libertadores da América</td>
+                <td>2012</td>
+                <td>Internacional</td>
+            </tr>
+            <tr>
+                <td>Campeonato Brasileiro</td>
+                <td>1990, 1998, 1999, 2005, 2011, 2015</td>
+                <td>Nacional</td>
+            </tr>
+            <tr>
+                <td>Copa do Brasil</td>
+                <td>1995, 2002</td>
+                <td>Nacional</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="fale-conosco">
+        <h2 class="titulo-section">Fale Conosco</h2>
+        <p>Se você tem alguma dúvida ou quer saber mais sobre o Corinthians, entre em contato conosco:</p>
+        <form action="submit_form.php" method="POST">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea><br><br>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Corinthians - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
